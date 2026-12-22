@@ -24,3 +24,11 @@ Java 17, Spring Boot, Spring Data JPA, H2, PostgreSQL e Maven.
 ```
 
 O perfil padrão é o `test`, que usa um banco H2 em memória, sem configuração adicional. A API fica em `http://localhost:8080`.
+
+Para usar o PostgreSQL local (perfil `dev`, porta `5433`, banco `dslist`), configure as variáveis de ambiente:
+
+| Variável | Descrição |
+| --- | --- |
+| `APP_PROFILE` | `dev` |
+| `DB_USERNAME` | usuário do banco (padrão: `postgres`) |
+| `DB_PASSWORD` | senha do banco |
